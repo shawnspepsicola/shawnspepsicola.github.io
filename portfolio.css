@@ -1,0 +1,130 @@
+
+
+    body{text-align:center}
+
+
+html, body {
+
+     cursor: url(Normal\ Select\ red.cur), auto;
+}
+
+     a:hover {
+cursor: url(Link\ Select\ red.cur), auto !important;
+     }
+
+
+a:link {
+  color: rgba(255, 205, 205, 0.897);
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(235, 50, 50);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+
+a:visited {
+  color: rgba(236, 208, 255, 0.336);
+  background-color: transparent;
+  text-decoration: none;
+}
+
+
+
+.cherry-bomb-one-regular {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h1 {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: rgb(255, 255, 255);
+        background-color: rgba(18, 65, 126, 0.726);
+
+
+}
+
+p {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: rgb(255, 255, 255);
+        background-color: rgba(18, 65, 126, 0.726);
+
+}
+
+
+b {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: rgb(255, 255, 255);
+        background-color: rgba(18, 65, 126, 0.726);
+
+}
+
+
+h2 {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: rgb(255, 255, 255);
+    background-color: rgba(18, 65, 126, 0.726);
+}
+
+
+i {
+  font-family: "Cherry Bomb One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    color: rgb(255, 255, 255);
+        background-color: rgba(18, 65, 126, 0.726);
+
+}
+
+
+
+body{
+    background-image: url('images/red-stars-red.gif');
+      background-position: center;
+  background-size: cover;
+    padding:0;
+    margin:0;
+}
+
+
+
+div {
+  background-color: rgba(43, 142, 255, 0.589);
+  width: 1120px;
+  border: 15px solid rgb(255, 255, 255);
+  padding: 50px;
+  margin: auto;
+  color:white
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.column {
+  float: left;
+  width: 50%;
+  padding: 10px;
+  height: 300px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
